@@ -1,0 +1,18 @@
+{"timestamp":"2025-12-07T19:46:10.233825Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-12-07T19:46:10.234609Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/pipeline.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-12-07T19:46:10.285074Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/pipeline.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2025-12-07T19:46:10.314235Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-12-07T19:46:10.314627Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-12-07T19:46:10.314905Z","level":"info","event":"Current task name:silver_to_gold","logger":"task.stdout"}
+{"timestamp":"2025-12-07T19:46:10.315155Z","level":"info","event":"Dag name:pipeline","logger":"task.stdout"}
+{"timestamp":"2025-12-07T19:46:10.316542Z","level":"info","event":"Calculando KPIs e Insights Silver -> Gold...","logger":"task.stdout"}
+{"timestamp":"2025-12-07T19:46:10.354513Z","level":"info","event":"Gerado: /opt/airflow/data/gold/kpi_vendas_por_pais.parquet","logger":"task.stdout"}
+{"timestamp":"2025-12-07T19:46:10.375578Z","level":"info","event":"Gerado: /opt/airflow/data/gold/kpi_vendas_mensais.parquet","logger":"task.stdout"}
+{"timestamp":"2025-12-07T19:46:10.401601Z","level":"info","event":"Gerado: /opt/airflow/data/gold/kpi_top_10_produtos.parquet","logger":"task.stdout"}
+{"timestamp":"2025-12-07T19:46:10.451595Z","level":"info","event":"Gerado: /opt/airflow/data/gold/insight_ticket_medio.parquet","logger":"task.stdout"}
+{"timestamp":"2025-12-07T19:46:10.472519Z","level":"info","event":"Gerado: /opt/airflow/data/gold/insight_recencia_clientes.parquet","logger":"task.stdout"}
+{"timestamp":"2025-12-07T19:46:10.472832Z","level":"info","event":"Processamento Gold finalizado com sucesso!","logger":"task.stdout"}
+{"timestamp":"2025-12-07T19:46:10.478327Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":215}
+{"timestamp":"2025-12-07T19:46:10.490443Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2025-12-07T19:46:10.490696Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2025-12-07T19:46:10.490983Z","level":"info","event":"Task operator:<Task(PythonOperator): silver_to_gold>","logger":"task.stdout"}

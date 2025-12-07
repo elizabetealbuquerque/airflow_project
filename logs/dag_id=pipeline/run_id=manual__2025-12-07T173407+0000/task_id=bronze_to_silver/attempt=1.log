@@ -1,0 +1,63 @@
+{"timestamp":"2025-12-07T17:34:10.446820Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-12-07T17:34:10.447685Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/pipeline.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-12-07T17:34:10.488224Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/pipeline.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2025-12-07T17:34:10.502252Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.502515Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.502787Z","level":"info","event":"Current task name:bronze_to_silver","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.503037Z","level":"info","event":"Dag name:pipeline","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.504476Z","level":"info","event":"Iniciando ingestão Bronze -> Silver...","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.518396Z","level":"error","event":"Task failed with exception","logger":"task","filename":"task_runner.py","lineno":1002,"error_detail":[{"exc_type":"BinderException","exc_value":"Binder Error: Invalid named parameter \"date_format\" for function read_csv_auto\nCandidates:\n    all_varchar BOOLEAN\n    allow_quoted_nulls BOOLEAN\n    auto_detect BOOLEAN\n    auto_type_candidates ANY\n    buffer_size UBIGINT\n    column_names VARCHAR[]\n    column_types ANY\n    columns ANY\n    comment VARCHAR\n    compression VARCHAR\n    dateformat VARCHAR\n    decimal_separator VARCHAR\n    delim VARCHAR\n    dtypes ANY\n    encoding VARCHAR\n    escape VARCHAR\n    filename ANY\n    files_to_sniff BIGINT\n    force_not_null VARCHAR[]\n    header BOOLEAN\n    hive_partitioning BOOLEAN\n    hive_types ANY\n    hive_types_autocast BOOLEAN\n    ignore_errors BOOLEAN\n    max_line_size VARCHAR\n    maximum_line_size VARCHAR\n    names VARCHAR[]\n    new_line VARCHAR\n    normalize_names BOOLEAN\n    null_padding BOOLEAN\n    nullstr ANY\n    parallel BOOLEAN\n    quote VARCHAR\n    rejects_limit BIGINT\n    rejects_scan VARCHAR\n    rejects_table VARCHAR\n    sample_size BIGINT\n    sep VARCHAR\n    skip BIGINT\n    store_rejects BOOLEAN\n    strict_mode BOOLEAN\n    thousands VARCHAR\n    timestampformat VARCHAR\n    types ANY\n    union_by_name BOOLEAN\n\n\nLINE 12:         FROM read_csv_auto('/opt/airflow/data/bronze/vendas.csv', normal...\n                      ^","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py","lineno":928,"name":"run"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py","lineno":1315,"name":"_execute_task"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/bases/operator.py","lineno":416,"name":"wrapper"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/standard/operators/python.py","lineno":213,"name":"execute"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/standard/operators/python.py","lineno":236,"name":"execute_callable"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/callback_runner.py","lineno":82,"name":"run"},{"filename":"/opt/airflow/dags/pipeline.py","lineno":43,"name":"tarefa_limpar_dados"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2025-12-07T17:34:10.519473Z","level":"info","event":"Task instance in failure state","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.519750Z","level":"info","event":"Task start","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.520211Z","level":"info","event":"Task:<Task(PythonOperator): bronze_to_silver>","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.520445Z","level":"info","event":"Failure caused by Binder Error: Invalid named parameter \"date_format\" for function read_csv_auto","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.520677Z","level":"info","event":"Candidates:","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.520904Z","level":"info","event":"    all_varchar BOOLEAN","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.521155Z","level":"info","event":"    allow_quoted_nulls BOOLEAN","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.521379Z","level":"info","event":"    auto_detect BOOLEAN","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.521603Z","level":"info","event":"    auto_type_candidates ANY","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.521839Z","level":"info","event":"    buffer_size UBIGINT","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.522085Z","level":"info","event":"    column_names VARCHAR[]","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.522311Z","level":"info","event":"    column_types ANY","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.522527Z","level":"info","event":"    columns ANY","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.522743Z","level":"info","event":"    comment VARCHAR","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.522979Z","level":"info","event":"    compression VARCHAR","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.523207Z","level":"info","event":"    dateformat VARCHAR","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.523422Z","level":"info","event":"    decimal_separator VARCHAR","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.523641Z","level":"info","event":"    delim VARCHAR","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.523858Z","level":"info","event":"    dtypes ANY","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.524148Z","level":"info","event":"    encoding VARCHAR","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.524384Z","level":"info","event":"    escape VARCHAR","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.524620Z","level":"info","event":"    filename ANY","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.524843Z","level":"info","event":"    files_to_sniff BIGINT","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.525088Z","level":"info","event":"    force_not_null VARCHAR[]","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.525335Z","level":"info","event":"    header BOOLEAN","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.525571Z","level":"info","event":"    hive_partitioning BOOLEAN","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.525787Z","level":"info","event":"    hive_types ANY","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.526012Z","level":"info","event":"    hive_types_autocast BOOLEAN","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.526253Z","level":"info","event":"    ignore_errors BOOLEAN","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.526502Z","level":"info","event":"    max_line_size VARCHAR","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.526749Z","level":"info","event":"    maximum_line_size VARCHAR","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.526992Z","level":"info","event":"    names VARCHAR[]","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.527217Z","level":"info","event":"    new_line VARCHAR","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.527437Z","level":"info","event":"    normalize_names BOOLEAN","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.527659Z","level":"info","event":"    null_padding BOOLEAN","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.527877Z","level":"info","event":"    nullstr ANY","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.528100Z","level":"info","event":"    parallel BOOLEAN","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.528377Z","level":"info","event":"    quote VARCHAR","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.528608Z","level":"info","event":"    rejects_limit BIGINT","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.528831Z","level":"info","event":"    rejects_scan VARCHAR","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.529052Z","level":"info","event":"    rejects_table VARCHAR","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.529274Z","level":"info","event":"    sample_size BIGINT","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.529489Z","level":"info","event":"    sep VARCHAR","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.529709Z","level":"info","event":"    skip BIGINT","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.529924Z","level":"info","event":"    store_rejects BOOLEAN","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.530170Z","level":"info","event":"    strict_mode BOOLEAN","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.530386Z","level":"info","event":"    thousands VARCHAR","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.530602Z","level":"info","event":"    timestampformat VARCHAR","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.530817Z","level":"info","event":"    types ANY","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.531028Z","level":"info","event":"    union_by_name BOOLEAN","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.531349Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.531594Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.531831Z","level":"info","event":"LINE 12:         FROM read_csv_auto('/opt/airflow/data/bronze/vendas.csv', normal...","logger":"task.stdout"}
+{"timestamp":"2025-12-07T17:34:10.532058Z","level":"info","event":"                      ^","logger":"task.stdout"}
